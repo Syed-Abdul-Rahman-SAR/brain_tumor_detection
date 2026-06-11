@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset folders
+dataset/
+datasets/
+data/
+
+# Large model files (if >100 MB)
+*.h5
+*.keras
+
+# Streamlit cache
+.streamlit/secrets.toml

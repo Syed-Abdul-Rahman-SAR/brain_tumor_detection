@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Diagnosis Report</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>📄 Diagnosis Report</h2>
+        <p><b>Patient:</b> {{ patient }}</p>
+        <p><b>Tumor Type:</b> {{ prediction.upper() }}</p>
+        <p><b>Confidence:</b> {{ confidence }}%</p>
+
+        {% if prediction == "notumor" %}
+            <p class="success">No tumor detected.</p>
+        {% else %}
+            <p class="warning">Tumor detected. Consult a doctor.</p>
+        {% endif %}
+
+        <a href="/download" class="btn">Download PDF Report</a>
+    </div>
+</body>
+</html>
